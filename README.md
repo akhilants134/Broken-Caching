@@ -1,5 +1,8 @@
-# Student Side-Hustle Platform 
+# Broken Caching
 
+This is the main branch. See the feature branch for all implementation and fixes.
+
+# Student Side-Hustle Platform
 
 This platform allows students to post and browse small tasks. Due to performance needs, an in-memory caching layer was added, but the implementation is unreliable.
 
@@ -21,9 +24,11 @@ This platform allows students to post and browse small tasks. Due to performance
 ## Setup Instructions
 
 ### 1. Prerequisites
+
 Ensure you have Node.js and PostgreSQL installed.
 
 ### 2. Backend Setup
+
 <pre>
 cd backend
 npm install
@@ -33,6 +38,7 @@ npm run dev
 </pre>
 
 ### 3. Frontend Setup
+
 <pre>
 cd frontend
 npm install
@@ -40,4 +46,5 @@ npm run dev
 </pre>
 
 ---
+
 **Goal**: Identify and fix the caching and response handling bugs to restore trust in the system.
